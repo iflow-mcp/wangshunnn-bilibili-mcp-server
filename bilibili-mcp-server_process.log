@@ -1,0 +1,8 @@
+[2025-12-02 14:35:00] [开始] 项目处理开始: bilibili-mcp-server
+[2025-12-02 14:35:00] [✅ 获取项目信息] github地址: https://github.com/wangshunnn/bilibili-mcp-server, 项目名称: bilibili-mcp-server
+[2025-12-02 14:35:00] [✅ Fork和克隆] Fork完成: iflow-mcp/wangshunnn-bilibili-mcp-server, 本地路径: /Users/hanyepeng/Desktop/Code库/auto-L1-18/auto-mcp-upload/data/wangshunnn-bilibili-mcp-server
+[2025-12-02 14:35:00] [✅ 阅读分析项目结构] 项目类型: Node.js项目，已有package.json和bin配置
+[2025-12-02 14:35:00] [✅ 修改配置文件] 将name改为@iflow-mcp/bilibili-mcp-server
+[2025-12-02 14:35:00] [✅ 构建项目] npm install和build成功
+[2025-12-02 14:35:00] [✅ 本地测试] 测试成功！获取到3个工具: get_user_info, get_video_info, search_videos
+[2025-12-02 14:35:00] [进行中] 创建并推送分支
